@@ -2,6 +2,8 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.5.
 
+This is a very basic Reminder project where we can add reminder with a time.
+
 ## Development server
 
 To start a local development server, run:
